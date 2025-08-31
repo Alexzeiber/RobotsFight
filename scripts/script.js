@@ -69,6 +69,16 @@ window.onload = function() {
 // ----- Set up ----- //
 
 
+// Mostrar creditos
+
+function showCredits(){
+    window.Credits.showModal()
+}
+
+function hideCredits(){
+    window.Credits.close()
+}
+
 /* +++++ Moverse entre pantallas +++++ */
 function ShowScreen(divId) {
     let screenPlay = document.getElementById("screenPlay");

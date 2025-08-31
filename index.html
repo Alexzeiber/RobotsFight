@@ -18,6 +18,17 @@
     
     <!-- Menu -->
     <div class="screen" id="screenMain">
+        
+         <dialog id="Credits" class="scrennCredits">
+                <div class="CreditsContent">
+                    <h2>Team Vanishing Point🎮</h2>
+                    <p>Alexzeiber Abreu</p>
+                    <p>Angel Rangel</p>
+                    <p>Jesus Guerrero</p>
+                    <button onmousedown="soundsBack.play()" class="buttonBack" onclick="hideCredits()">Cerrar</button>
+                </div>
+        </dialog>
+
         <div class="mainItems">
             <div>
                 <img src="src/Sprites/Title.png" alt="Title" class="ImgMain1">
@@ -36,6 +47,11 @@
                 <button onmouseover="buttonsOverSounds.play()" onmousedown="buttonsSounds.play()" class="button" onclick="ShowScreen('screenSelectPlayers')">
                     <img src="src/Sprites/Start.png" alt="Comienzo" class="ImgMain3">
                 </button>
+            </div>
+        </div>
+        <div>
+            <div>
+                <button onmousedown="soundsBack.play()" class="buttonBack" onclick="showCredits()" >Creditos</button>
             </div>
         </div>
     </div>
