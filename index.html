@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="x-UA-Compatible" content="IE-adge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robot Fight</title>
+    <link rel="stylesheet" href="styles/Styles.css">  
+</head>
+<body>
+
+    <!-- Pantalla de Play -->
+    <div id="screenPlay">
+        <button class="button" id="buttonPlay" onclick="playGame()" onmouseover="buttonsOverSounds.play()">
+            PLAY
+        </button>
+    </div>
+    
+    <!-- Menu -->
+    <div class="screen" id="screenMain">
+        <div class="mainItems">
+            <div>
+                <img src="src/Sprites/Title.png" alt="Title" class="ImgMain1">
+            </div>
+        </div>
+        <div class="mainItems">
+            <div>
+                <img src="src/Sprites/Player1.png" alt="Player1" class="ImgMain2">
+            </div>
+            <div>
+                <img src="src\Sprites\Enemies\Enemy1.png" alt="Enemy1"class="ImgMain2">
+            </div>
+        </div>
+        <div class="mainItems">
+            <div>
+                <button onmouseover="buttonsOverSounds.play()" onmousedown="buttonsSounds.play()" class="button" onclick="ShowScreen('screenSelectPlayers')">
+                    <img src="src/Sprites/Start.png" alt="Comienzo" class="ImgMain3">
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Selector de Personaje -->
+    <div class="screen" id="screenSelectPlayers">
+        <button onmousedown="soundsBack.play()" class="buttonBack" onclick="ShowScreen('screenMain')">Volver</button>
+        <h1 class="textCenter">Selecciona tu Personaje</h1>
+        <div class="selectorItem">
+            <div class="selectPlayer">
+                <button onmouseover="buttonsOverSounds.play()" onmousedown="buttonsSounds.play()"class="button" onclick="SelectRobot('rojo')">
+                    <img src="src/Sprites/Player1.png" id="selectPlayer1" alt="Player1" class="ImgMain2">
+                </button>
+                <h2 class="textCenter">Robot 1</h2>
+                <div>
+                    <p>
+                        HP: 1000<br>
+                        AT: 200<br>
+                        DF: 30<br>
+                    </p>
+                </div>
+            </div>
+            <div class="selectPlayer">
+                <button onmouseover="buttonsOverSounds.play()" onmousedown="buttonsSounds.play()" class="button" onclick="SelectRobot('verde')">
+                    <img src="src/Sprites/Player2.png" id="selectPlayer2" alt="Player2" class="ImgMain2">
+                </button>
+                <h2 class="textCenter">Robot 2</h2>
+                <div>
+                    <p>
+                        HP: 1000<br>
+                        AT: 125<br>
+                        DF: 120<br>
+                    </p>
+                </div>
+            </div>
+            <div class="selectPlayer">
+                <button onmouseover="buttonsOverSounds.play()" onmousedown="buttonsSounds.play()" class="button" onclick="SelectRobot('azul')">
+                    <img src="src/Sprites/Player3.png" id="selectPlayer3" alt="Player3" class="ImgMain2">
+                </button>
+                <h2 class="textCenter">Robot 3</h2>
+                <div>
+                    <p>
+                        HP: 1000<br>
+                        AT: 80<br>
+                        DF: 80<br>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mapas -->
+    <div class="screen" id="screenMap">
+        <button class="buttonBack" id="back" onmousedown="soundsBack.play()" onclick="ShowScreen('screenSelectPlayers')">
+            Volver
+        </button>
+        <div class="mapItems">
+            <button class="buttonMap1" id="button1Map1" onmouseover="overLevels.play()" onmousedown="startLevels.play()" onclick="SelectBattle(1)">
+                <!-- 
+                    <img src="src/Sprites/level.png" width="90px" height="50px">
+                -->
+                1
+            </button>
+            <button class="buttonMap1" id="button3Map1" onmouseover="overLevels.play()" onmousedown="startLevels.play()" onclick="SelectBattle(3)">
+                3
+                <!-- 
+                    <img src="../RobotsFight/src/Sprites/DETALLES PNG/level2.png" width="90px" height="50px">
+                -->
+            </button>
+            <button class="buttonMap1" id="button5Map1" onmouseover="overLevels.play()" onmousedown="startLevels.play()" onclick="SelectBattle(5)">
+                5
+                <!-- 
+                    <img src="../RobotsFight/src/Sprites/DETALLES PNG/level3.png" width="90px" height="50px">
+                -->
+            </button>
+        </div>
+        <!-- 
+            <div class="divNext">
+                <button class="buttonNext" class="mapItems" onclick="ShowScreen('screenMap1')">Siguiente</button>
+            </div>
+        -->
+        <div class="mapItems">
+            <button class="buttonMap1" id="button2Map1" onmouseover="overLevels.play()" onmousedown="startLevels.play()" onclick="SelectBattle(2)">
+                2
+                <!-- 
+                    <img src="../RobotsFight/src/Sprites/DETALLES PNG/level4.png"width="90px" height="50px">
+                -->
+            </button>
+            <button class="buttonMap1" id="button4Map1" onmouseover="overLevels.play()" onmousedown="startLevels.play()" onclick="SelectBattle(4)">
+                4
+                <!--
+                    <img src="../RobotsFight/src/Sprites/DETALLES PNG/level5.png"width="90px" height="50px">
+                -->
+            </button>
+            <button class="buttonMap1" id="button6Map1" onmouseover="overLevels.play()" onmousedown="startLevels.play()" onclick="SelectBattle(6)">
+                6
+                <!--
+                    <img src="../RobotsFight/src/Sprites/DETALLES PNG/level6.png"width="90px" height="50px">
+                -->
+            </button>
+        </div>
+        <button class="buttonBack" id="workShop" onmousedown="soundsBack.play()" onclick="ShowScreen('screenWorkshop')">
+            Taller
+        </button>
+    </div>
+
+    <!-- Combate -->
+    <div class="screen" id="screenCombat">
+        <div class="MainCombat">
+
+            <dialog id="TryAgain" class="scrennTryAgain">
+                <h1>Perdiste</h1>
+            <button onmousedown="gameOver.play()" class="buttonsGOBN" onclick="Volver('screenMap')">Volver al mapa</button>
+            <button onmousedown="gameOver.play()" class="buttonGOBN" onclick="Reintentar()">Intentar de nuevo</button>
+            </dialog>
+
+            <dialog id="Winner" class="scrennWinner">
+                <h1>Ganaste</h1>
+                <button onmousedown="youWin.play()" class="buttonsyWBN" onclick="Volver('screenMap')">Volver al mapa</button>
+                <button onmousedown="youWIn.play()"class="buttonsyWBN" onclick="NextLevel()" >Siguiente nivel</button>
+                <!-- 
+                    <button onmousedown="youWIn.play()"class="buttonsyWBN" onclick="Next('codeEnemy')" >Siguiente nivel</button>
+                -->
+            </dialog>
+
+    <div class="Box1">
+        <p class="texCombat" id="PlayerHp">PS: --</p>
+        <p class="texCombat"  id="PlayerEp">PE: --</p>
+        <img id="robotPlayer" src="src/Sprites/Player1.png" alt="Player">
+        <img id="AnimatePlayer" src="" alt="Animate">
+        </div>
+
+        <div class="Box2">
+            <button onmousedown="attack.play()" class="BtnCombat" id="attack">Ataque</button>
+            <button onmousedown="defense.play()" class="BtnCombat" id="defense">Defensa</button>
+            <button onmousedown="specialAttack.play()" class="BtnCombat" id="atSpecial">At.Special</button>
+        </div>
+
+        <div class="Box3">
+            <p class="texCombat2" id="EnemyHp">HP: --</p>
+            <img id="Enemy" src="" alt="Enemy">
+            <img id="AnimateEnemy" src="" alt="Animate">
+            </div>
+        </div>
+        
+        <div>
+            <button id="buttonBattleBack" onmousedown="soundsBack.play()" onclick="ShowScreen('screenMap')">Volver</button>
+        </div>
+    </div>
+
+    <!-- Taller -->
+    <div class="screen" id="screenWorkshop">
+        <button onmousedown="soundsBack.play()" class="buttonBack" onclick="ShowScreen('screenMap')">Volver</button>
+        <h1 class="textCenter">Taller</h1>
+        <div class="xpScrapIndicator">
+            <h2 id="xpIndicator" class="xpScrapIndicatorChild"></h2>
+            <h2 id="scrapIndicator" class="xpScrapIndicatorChild">Chatarra: --</h2>
+        </div>
+        <div class="upgradeContainer" id="upgradeHealth">
+            <img class="upgradeImg" src="src/Sprites/vida.png">
+            <div class="upgradeLevel" id="upgradeHealthIndicator"></div>
+            <button onmousedown="workShop.play()"class="upgradeAdd" id="upgradeAddHealth" onclick="Upgrade('levelHealth')">+</button>
+            <button class="upgradeAdd" id="upgradeAddHealthDisable" disabled>+</button>
+        </div>
+        <h3 class="priceUpgrade" id="priceUpgradeHealth">Precio: ---</h3>
+        
+        <div class="upgradeContainer">
+            <img class="upgradeImg" src="src/Sprites/defensa.png">
+            <div class="upgradeLevel" id="upgradeDefenseIndicator"></div>
+            <button onmousedown="workShop.play()"class="upgradeAdd" id="upgradeAddDefense" onclick="Upgrade('levelDefense')">+</button>
+            <button class="upgradeAdd" id="upgradeAddDefenseDisable" disabled>+</button>
+        </div>
+        <h3 class="priceUpgrade" id="priceUpgradeDefense">Precio: ---</h3>
+        
+        <div class="upgradeContainer">
+            <img class="upgradeImg" src="src/Sprites/ataque.png">
+            <div class="upgradeLevel" id="upgradeAttackIndicator"></div>
+            <button onmousedown="workShop.play()"class="upgradeAdd" id="upgradeAddAttack" onclick="Upgrade('levelAttack')">+</button>
+            <button class="upgradeAdd" id="upgradeAddAttackDisable" disabled>+</button>
+        </div>
+        <h3 class="priceUpgrade" id="priceUpgradeAttack">Precio: ---</h3>
+
+    </div>
+
+    <!-- Transicion -->
+    <div id="screenTransition"></div>
+<!-- 
+    <button class="buttonOptions" id="playMusic" onclick="PlayMusic()">
+        <img src="src/Items/Sound-removebg-preview.png" alt="" width="50" height="50">
+    </button>
+-->
+
+    <div id="particles-js"></div>
+    
+    <script src="scripts/script.js"></script>
+    <script src="scripts/particles.min.js"></script>
+    <script src="scripts/particles js config.js"></script>
+    <script src="scripts/Sdc.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+Menu Inicio
+    Estructura
+    Estetica
+    Funcionalidad
+
+Personajes seleccionables
+    Rojo
+    Verde
+    Azul
+
+Mapas
+    Estructura
+        Niveles
+        Siguiente Mapa
+    Estetica
+    Funcionalidad
+        Moverse entre escenarios
+
+Interfaz de Combate
+    Estructura
+        Vida Jugador
+        Energia Jugador
+        Vida Enemigo
+        Botones Acciones
+        Aviso Acciones Enemigo
+        Marca turnos
+    Estetica
+        Ponerlo todo bonito y acomodado
+        Personajes
+        Barra de Vida
+        Barra de Energia
+        Botones
+    Funcionalidad
+        Sistema por turnos
+            Acciones Jugador
+                Ataque normal
+                Ataque especial
+                Recuperacion
+            Inteligencia Enemigo
+
+Taller de mejoras
+    Estructura
+    Estetica
+    Funcionalidad
+
+Sistema de guardado de partidas
+    Crear partida
+    Guardar partida
+    Cargar partida
+    Borrar partida
