@@ -213,6 +213,7 @@ buttonsOver.forEach(button => {
 
 function PlayMusic(){
     if(soundtrack.paused){
+        soundtrack.loop=true
         soundtrack.play()
     }else{
         soundtrack.pause()
